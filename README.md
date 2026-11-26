@@ -85,3 +85,11 @@ KIKUYU BRIAN - BSCCS/2024/74678
 PHILIP PHILEMON - BSS/2022/53061
 
 JAMES LAAT - BSS/2024/54875
+
+## Tips for running and reviewing
+
+- **Run from the repository root.** Running a script from inside its topic folder can break the paths to `data/` and `common/`.
+- **Install both sets of dependencies.** Run `pip install -r requirements.txt` for Python and `Rscript install_r_packages.R` for R before running any topic.
+- **Results are reproducible.** The datasets use a fixed seed (4131), so re-running a script should give the same numbers each time.
+- **Compare Python and R.** Each topic has both implementations, so check that `outputs/` from the two agree. Small differences in the last decimal places are normal.
+- **Synthetic data.** All datasets are simulated, so the findings illustrate the methods and do not describe real populations.
